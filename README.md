@@ -1,5 +1,7 @@
 # pdf-text-extraction 🚀
 
+![Output Dashboard](docs/output.png)
+
 ## Introduction
 
 **pdf-text-extraction** is a fully local, AI-powered financial data extraction pipeline. It is designed to ingest massive company Annual Reports (PDFs), utilize local Large Language Models (LLMs) to precisely extract key financial metadata (such as Company Name, BSE/NSE links, Official Websites, and 'About Us' descriptions), and present them in a premium visual dashboard.
